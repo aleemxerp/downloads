@@ -1,7 +1,10 @@
 # Aleemx downloads
 
-**تحميل برنامج أليم إكس — آخر نسخة:** https://github.com/aleemxerp/downloads/releases/latest/download/AleemxSetup.exe
+**التحميل متوقف مؤقتًا** لحد ما النسخة الجديدة تخلص اختبارها على ويندوز.
 
-كل النسخ: https://github.com/aleemxerp/downloads/releases/latest
+النسخة اللي كانت معروضة هنا قبل كده (`releases/latest/download/AleemxSetup.exe`) كانت بتوصّل لنسخة **قديمة**، فشيلنا اللينك بدل ما حد ينزّل نسخة مش محدّثة.
+
+كل النسخ المنشورة (بما فيها نسخ الاختبار) موجودة هنا:
+https://github.com/aleemxerp/downloads/releases
 
 الريبو ده ملفات تحميل بس — مفيش كود هنا.
